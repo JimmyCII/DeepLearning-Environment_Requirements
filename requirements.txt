@@ -1,0 +1,54 @@
+# ============================================================
+# requirements.txt
+# Deep Learning Specialization – Course Notebook Dependencies
+# Environment: deep_learning_env  |  Python 3.12
+# Generated: 2026-05-03
+# ============================================================
+# Install with:
+#   pip install -r requirements.txt
+# ============================================================
+
+# --- Core scientific stack ---
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+
+# --- Machine learning ---
+scikit-learn
+scikit-image          # skimage – used in image processing notebooks
+
+# --- Deep learning: TensorFlow / Keras ---
+tensorflow>=2.15      # includes keras 3.x via tf.keras
+keras-tuner           # hyperparameter search (Lesson 7 LEP)
+scikeras              # scikit-learn wrapper for Keras classifiers (Lesson 7)
+tf-keras              # legacy keras 2.x API compatibility shim
+
+# --- Deep learning: PyTorch ---
+# NOTE: Install PyTorch separately using the official command below.
+# CPU-only (recommended for most users):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# GPU (CUDA 12.1):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch                 # Lesson 6 PyTorch notebooks
+torchvision           # Lesson 6 PyTorch – dataset/transform utilities
+
+# --- Computer vision ---
+opencv-python         # cv2 – object detection, video, image ops (Lessons 8–11)
+pillow                # PIL/Image – image loading and manipulation
+imutils               # convenience functions for OpenCV (Lesson 10 YOLO)
+imageio               # video frame reading (Lesson 11 video classification)
+
+# --- NLP / Transformers ---
+nltk                  # tokenisation, stopwords (Lesson 12 BERT intro)
+transformers          # Hugging Face – BERT, pipeline API (Lesson 12)
+
+# --- Utilities ---
+sympy                 # symbolic math (Lesson 4 forward propagation)
+tqdm                  # progress bars
+requests              # HTTP – dataset download helpers
+six                   # Python 2/3 compat shim (tensorflow dependency)
+ipython               # enhanced REPL, display utilities in notebooks
+ipykernel             # Jupyter kernel registration
+ipywidgets            # interactive widgets in notebooks

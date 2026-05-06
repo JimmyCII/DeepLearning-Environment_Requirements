@@ -1,0 +1,79 @@
+name: deep_learning_env
+# ============================================================
+# environment.yml
+# Deep Learning Specialization – Conda Environment
+# Created: 2026-05-03
+# ============================================================
+# Create with:
+#   conda env create -f environment.yml
+# Activate with:
+#   conda activate deep_learning_env
+# Register as Jupyter kernel with:
+#   python -m ipykernel install --user --name deep_learning_env --display-name "Python (deep_learning_env)"
+# ============================================================
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Python version – compatible with TF 2.20, PyTorch 2.x
+  - python=3.12
+
+  # Core scientific stack (prefer conda-forge for binary compatibility)
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+
+  # Machine learning
+  - scikit-learn
+  - scikit-image
+
+  # Jupyter environment
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - ipywidgets
+  - ipython
+  - widgetsnbextension
+
+  # Utilities
+  - tqdm
+  - pyyaml
+  - requests
+  - six
+  - sympy
+  - pillow
+  - imageio
+
+  # Build tools
+  - pip
+
+  - pip:
+      # --- TensorFlow / Keras ---
+      - tensorflow>=2.15
+      - keras-tuner
+      - scikeras
+      - tf-keras
+
+      # --- Computer vision (pip builds are more reliable on Windows) ---
+      - opencv-python
+      - imutils
+
+      # --- NLP ---
+      - nltk
+      - transformers
+
+      # --- PyTorch ---
+      # IMPORTANT: Replace this line with the appropriate PyTorch install command.
+      # CPU-only (default, works on all machines):
+      #   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      # GPU/CUDA 12.1:
+      #   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+      #
+      # After activating the environment, run one of the commands above.
+      # Uncomment ONLY ONE of the two lines below or run the command manually:
+      # - torch --index-url https://download.pytorch.org/whl/cpu
+      # - torchvision --index-url https://download.pytorch.org/whl/cpu
