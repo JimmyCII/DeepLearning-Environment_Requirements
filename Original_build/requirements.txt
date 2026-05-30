@@ -35,7 +35,7 @@ torch                 # Lesson 6 PyTorch notebooks
 torchvision           # Lesson 6 PyTorch – dataset/transform utilities
 
 # --- Computer vision ---
-opencv-python         # cv2 – object detection, video, image ops (Lessons 8–11)
+opencv-python         # provides cv2 – object detection, video, image ops (Lessons 8–11)
 pillow                # PIL/Image – image loading and manipulation
 imutils               # convenience functions for OpenCV (Lesson 10 YOLO)
 imageio               # video frame reading (Lesson 11 video classification)

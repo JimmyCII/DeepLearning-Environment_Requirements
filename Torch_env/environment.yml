@@ -1,0 +1,29 @@
+name: torch_env
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - ipython
+  - jupyterlab
+  - notebook
+  - ipywidgets
+  - widgetsnbextension
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - matplotlib
+  - seaborn
+  - imageio
+  - tqdm
+  - pyyaml
+  - requests
+  - sympy
+  - pip:
+      - -r requirements.txt

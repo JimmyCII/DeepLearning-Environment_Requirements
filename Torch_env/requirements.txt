@@ -1,0 +1,11 @@
+# Torch_env pip dependencies.
+#
+# Keep TensorFlow out of this environment. This env exists to avoid Windows
+# OpenMP DLL collisions between PyTorch and TensorFlow/native Intel runtimes.
+
+opencv-python
+pillow
+imutils
+nltk
+transformers
+sentencepiece

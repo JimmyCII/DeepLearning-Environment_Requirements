@@ -1,0 +1,8 @@
+# Optional Hugging Face training/evaluation utilities.
+#
+# Install only after installing PyTorch from requirements-torch-cu128.txt or
+# requirements-torch-cpu.txt so pip does not pull a default PyPI torch wheel.
+
+datasets
+accelerate
+evaluate

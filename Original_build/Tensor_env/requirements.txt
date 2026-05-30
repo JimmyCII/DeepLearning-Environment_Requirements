@@ -1,0 +1,14 @@
+# Tensor_env pip dependencies.
+#
+# Keep PyTorch out of this environment. This env exists for TensorFlow/Keras
+# course notebooks and capstones on native Windows.
+
+tensorflow>=2.21,<2.22
+keras-tuner
+scikeras
+tf-keras>=2.21,<2.22
+opencv-python
+imutils
+nltk
+transformers
+sentencepiece

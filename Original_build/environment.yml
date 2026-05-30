@@ -59,7 +59,7 @@ dependencies:
       - tf-keras
 
       # --- Computer vision (pip builds are more reliable on Windows) ---
-      - opencv-python
+      - opencv-python  # provides cv2
       - imutils
 
       # --- NLP ---

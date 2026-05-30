@@ -1,0 +1,31 @@
+name: tensor_env
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - ipython
+  - jupyterlab
+  - notebook
+  - ipywidgets
+  - widgetsnbextension
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - matplotlib
+  - seaborn
+  - pillow
+  - imageio
+  - tqdm
+  - pyyaml
+  - requests
+  - sympy
+  - h5py
+  - pip:
+      - -r requirements.txt
